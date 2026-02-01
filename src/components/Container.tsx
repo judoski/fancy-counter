@@ -13,7 +13,7 @@ function Container() {
         const handleClick = (event: KeyboardEvent) => {
             if (event.code === 'Space') {
                 if (!locked) {
-                    setCount(count + 1);
+                    setCount(prev => prev + 1);
                 }
             }
         };
