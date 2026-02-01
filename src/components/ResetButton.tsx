@@ -14,7 +14,7 @@ function ResetButton({ setCount }: Props) {
 
     return (
         <button className='reset-btn' onClick={handleCick}>
-            <ResetIcon className='reset-btn-icon' />
+            <ResetIcon className='reset-btn-icon' aria-label='reset' />
         </button>
     );
 }
