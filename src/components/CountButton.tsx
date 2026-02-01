@@ -27,8 +27,12 @@ function CountButton({ setCount, type, locked }: Props) {
 
     return (
         <button className='count-btn' onClick={handleClick} disabled={locked}>
-            {type === 'decrement' && <MinusIcon className='count-btn-icon' />}
-            {type === 'increment' && <PlusIcon className='count-btn-icon' />}
+            {type === 'decrement' && (
+                <MinusIcon className='count-btn-icon' aria-label='decrement' />
+            )}
+            {type === 'increment' && (
+                <PlusIcon className='count-btn-icon' aria-label='increment' />
+            )}
         </button>
     );
 }
