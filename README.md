@@ -76,6 +76,19 @@ Spacebar Increment counter
 
 ---
 
+## 🧪 Test Cases
+
+| Test Case             |
+| --------------------- |
+| Increment counter     |
+| Decrement counter     |
+| Reset counter         |
+| Keyboard increment    |
+| Max limit enforcement |
+| Min limit enforcement |
+| UI lock state         |
+| Unlock after reset    |
+
 ## 🚀 Installation & Running Locally
 
 ```bash
